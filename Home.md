@@ -1,5 +1,18 @@
 # Temporary Doc Page
 
+#### Admin page
+It's at `/manage`.
+
+#### Per-board configuration
+The *Config* field accepts the same options as in config.rb, in JSON format. Example:
+```
+{
+  "forced_anon": true,
+  "anon": "VIPPER"
+}
+```
+Although, there's not much you can override for now.
+
 #### Capcodes and posting commands.
 Posting commands are entered in the *Name* field, use a hash (#) as separator and come after tripcodes.  
 This can be used to implement all kind of inane features such as *fortune* and *dice rolls*. Right now it's only used for capcodes.
