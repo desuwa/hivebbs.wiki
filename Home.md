@@ -56,3 +56,8 @@ Then add the paths to `views/assets.erb`:
 <link rel="stylesheet" href="<%= asset('/stylesheets/prettify/Active4D.css'.freeze) %>">
 <script type="text/javascript" src="<%= asset('/javascripts/prettify/prettify.js'.freeze) %>"></script>
 ````
+
+#### Tegaki
+Grab the files from [here](https://github.com/desuwa/tegaki).  
+Put the *js* file into `/javascripts`, the *css* into `/stylesheets` and set the `tegaki` config option to `true`.  
+File uploads need to be enabled, which means you'll also need ImageMagick.
