@@ -47,7 +47,7 @@ It just works.
 IPv6 bans cover the /64 block.
 
 #### Syntax highlighting inside code blocks
-Download [Google Code Prettify](https://code.google.com/p/google-code-prettify/). Don't use their hosted/autoloading version.
+Download [Google Code Prettify](https://github.com/google/code-prettify). Don't use their hosted/autoloading version.
 
 Put `prettify.js` inside `public/javascripts/prettify`.  
 Pick a color theme and put the css inside `public/stylesheets/prettify`.  
