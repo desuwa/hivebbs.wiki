@@ -11,7 +11,7 @@ The *Config* field accepts the same options as in config.rb, in JSON format. Exa
   "anon": "VIPPER"
 }
 ```
-Although, there's not much you can override for now.
+Overridable options are `tegaki`, `anon`, `forced_anon`, `file_uploads`, `tegaki_width`, `tegaki_height`, `tegaki_data_limit`, `captcha`, `file_limits`, `file_types`, `thumb_dimensions`
 
 #### Capcodes and posting commands.
 Posting commands are entered in the *Name* field, use a hash (#) as separator and come after tripcodes.  
