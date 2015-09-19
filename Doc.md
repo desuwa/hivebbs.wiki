@@ -1,7 +1,7 @@
 # Temporary Doc Page
 
 #### Admin page
-It's at `/manage`.
+It's at `/manage`. Disable `secure_cookies` if you don't have SSL or you won't be able to log in.
 
 #### Per-board configuration
 The *Config* field accepts the same options as in config.rb, in JSON format. Example:
