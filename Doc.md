@@ -49,12 +49,12 @@ IPv6 bans cover the /64 block.
 #### Syntax highlighting inside code blocks
 Download [Google Code Prettify](https://github.com/google/code-prettify). Don't use their hosted/autoloading version.
 
-Put `prettify.js` inside `public/javascripts/prettify`.  
-Pick a color theme and put the css inside `public/stylesheets/prettify`.  
+Put `prettify.js` inside `public/js/prettify`.  
+Pick a color theme and put the css inside `public/css/prettify`.  
 Then add the paths to `views/assets.erb`:
 ````
-<link rel="stylesheet" href="<%= asset('/stylesheets/prettify/Active4D.css'.freeze) %>">
-<script type="text/javascript" src="<%= asset('/javascripts/prettify/prettify.js'.freeze) %>"></script>
+<link rel="stylesheet" href="<%= asset('/css/prettify/Active4D.css'.freeze) %>">
+<script type="text/javascript" src="<%= asset('/js/prettify/prettify.js'.freeze) %>"></script>
 ````
 
 #### Tegaki
