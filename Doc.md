@@ -59,5 +59,5 @@ Then add the paths to `views/assets.erb`:
 
 #### Tegaki
 Grab the files from [here](https://github.com/desuwa/tegaki).  
-Put the *js* file into `/public/js`, the *css* into `/public/css` and set the `tegaki` config option to `true`.  
+Put the *js* file into `public/js`, the *css* into `public/css` and set the `tegaki` config option to `true`.  
 File uploads need to be enabled, which means you'll also need ImageMagick.
